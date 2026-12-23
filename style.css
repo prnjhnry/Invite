@@ -185,7 +185,7 @@ body {
 
     background:
         linear-gradient(rgba(25,25,25,.48), rgba(25,25,25,.48)),
-        url("images/wed 7.jpg");
+        url("images/wed 7.JPG");
 
     background-size: cover;
     background-position: center;
@@ -319,7 +319,7 @@ section:not(.hero):not(.envelope-screen) {
 
     background:
         linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
-        url("images/wed 5.jpg");
+        url("images/wed 5.JPG");
 
     background-size: cover;
     background-position: center;
